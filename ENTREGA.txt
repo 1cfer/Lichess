@@ -1,0 +1,19 @@
+TRABAJO FINAL - LICHESS
+Fernando Castro
+
+1. Informe: Trabajo_Final_Lichess.pdf (4 páginas)
+2. Colab: https://colab.research.google.com/github/1cfer/Lichess/blob/main/Trabajo_Final_Lichess.ipynb
+3. Aplicación: https://lichesstest.streamlit.app/
+4. Código: https://github.com/1cfer/Lichess
+5. Dataset original: datos/Lichess_Kaggle.zip
+
+Fuente: https://www.kaggle.com/datasets/datasnaek/chess
+
+Para Colab, suba el ZIP original en la celda de carga y ejecute por etapas.
+No es necesario reentrenar para abrir o usar Streamlit.
+
+Para reproducir localmente el modelamiento, instale requirements-colab.txt y ejecute:
+python entrenar.py --dataset datos/Lichess_Kaggle.zip
+
+El entrenamiento anidado puede tardar. El notebook incluye salidas del experimento local original; no se presentan como ejecución remota de Colab.
+La predicción de la página publicada sí se verificó en Streamlit.

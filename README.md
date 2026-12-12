@@ -16,3 +16,11 @@ El modelo JSON contiene los parámetros del escalador y de la red entrenados en 
 F1 macro de prueba: 0.440. Exactitud: 0.604. Detección de tablas: 16/255. Las puntuaciones no están calibradas.
 
 Fuente: https://www.kaggle.com/datasets/datasnaek/chess
+
+## Entrega
+
+Aplicación: https://lichesstest.streamlit.app/
+
+Colab: https://colab.research.google.com/github/1cfer/Lichess/blob/main/Trabajo_Final_Lichess.ipynb
+
+El ZIP del dataset original se entrega aparte; el cuaderno pide subirlo. El informe contiene los cinco numerales y capturas del despliegue.
